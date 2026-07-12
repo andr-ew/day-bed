@@ -1,5 +1,5 @@
 # day-bed
-![IMG_8111.JPG](ahhh)
-![IMG_8645.JPG](eeeep)
-![Letter - 1.png](sorry fix later)
-![Letter - 2.png](pffff)
+![ahhh](IMG_8111.JPG)
+![eeeep](IMG_8645.JPG)
+![sorry fix later](Letter - 1.png)
+![pffff](Letter - 2.png)
